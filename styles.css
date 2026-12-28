@@ -1,1 +1,51 @@
 /*  your css code here. If applicable */
+body {
+  margin: 0;
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  background-color: #011e29;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
+
+.news-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px;
+}
+
+.latest-news-section {
+  background-color: #ffffff;
+  padding: 16px;
+  width: 22%;
+  border-radius: 6px;
+}
+
+.main-article-section {
+  background-color: #ffffff;
+  padding: 16px;
+  width: 44%;
+  text-align: center;
+  border-radius: 6px;
+}
+
+.pictorial-news-section {
+  background-color: #ffffff;
+  padding: 16px;
+  width: 24%;
+  text-align: center;
+  border-radius: 6px;
+}
+
+.pictorial-news-section img {
+  display: block;
+  width: 100%;
+  margin: 8px auto;
+  border-radius: 4px;
+}
